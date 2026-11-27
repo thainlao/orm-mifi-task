@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/learning_test}
+    username: ${TEST_DB_USER:learning}
+    password: ${TEST_DB_PASSWORD:unused-test-placeholder}
+app:
+  seed: false

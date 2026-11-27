@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: learning-platform
+  profiles:
+    default: dev
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        default_batch_fetch_size: 32
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: never
